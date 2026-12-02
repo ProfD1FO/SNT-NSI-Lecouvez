@@ -122,11 +122,11 @@ Une porte logique peut être utilisée seule, mais il est également possible d'
 
 On obtient alors un **circuit combinatoire** : un ensemble de portes logiques reliées entre elles, dont les sorties dépendent uniquement des valeurs présentes sur les entrées.
 
-Prenons l'exemple d'un circuit constitué de plusieurs portes :
+Prenons l'exemple d'un circuit constitué de très nombreuses portes dans le processeur :
 
 ![Exemple de circuit combinatoire](images/circuit-combinatoire.png)
 
-Pour comprendre le fonctionnement d'un tel circuit, il faut suivre les signaux depuis les entrées jusqu'à la sortie. Chaque porte réalise son opération, puis transmet son résultat à la porte suivante.
+Pour comprendre le fonctionnement d'un tel circuit, il faut suivre les signaux depuis les entrées jusqu'à la sortie. Chaque porte réalise son opération, puis transmet son résultat à la porte suivante. Néanmoins pour préserver votre santé mentale, nous allons nous concentrer sur des circuits plus simples pour le moment.
 
 ### Lire un circuit combinatoire
 
@@ -176,13 +176,13 @@ Pour comprendre son fonctionnement, il faut procéder étape par étape :
 
 Prenons un exemple avec A = 1, B = 0 et C = 1.
 
-- Première porte : \(1 \text{ ET } 0 = 0\).
+- On fait d'abord la première porte : \(1 \text{ ET } 0 = 0\).
 
-- Deuxième porte : \(0 \text{ OU } 1 = 1\).
+- Puis ensuite on utilise ce résultat pour effectuer la deuxième porte : \(0 \text{ OU } 1 = 1\).
 
 La sortie finale du circuit vaut donc **1**.
 
-On peut également représenter ce fonctionnement avec une expression booléenne :
+On peut également représenter ce fonctionnement avec une **expression booléenne** de la forme :
 
 \(S = (A \text{ ET } B) \text{ OU } C\)
 
@@ -199,6 +199,8 @@ Les parenthèses permettent de comprendre qu'il faut d'abord effectuer l'opérat
     Puis utiliser X pour calculer la sortie :
 
     \(S = X \text{ OU } C\)
+	
+	Retenez bien que les formules de la forme S = ... sont appelées des **expressions booléennes**
 
 #### Construire une table de vérité
 

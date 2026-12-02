@@ -22,10 +22,18 @@ Nos machines sont en permanence en train d'exécuter des programmes et de manipu
 
 - [Cours 3 — Architecture multicoeurs](05-multiproc.md)
 
+- [Cours 4 — Circuits combinatoires](07-circuits.md)
+
 ### Exercices
 
 - [Exercices 1 — L'architecture de Von Neumann](02-exos_archi.md)
 
 - [Exercices 2 — Exécution des instructions par le processeur](04-exos_assembleur.md)
 
-- [Exercices 3 — L'architecture de Von Neumann](06-exos_multiproc.md)
+- [Exercices 3 — Architecture multicoeurs](06-exos_multiproc.md)
+
+- [Exercices 4 — Circuits combinatoires](08-exos_circuits.md)
+
+### TP
+
+- [TP — Additionneur binaire](09-tp_additionneur.md)
