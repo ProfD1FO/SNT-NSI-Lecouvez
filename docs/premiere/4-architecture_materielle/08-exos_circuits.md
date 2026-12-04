@@ -53,3 +53,49 @@ Pour les expressions suivantes, donnez la table de vérité complète du circuit
 **2.** S = NON (A OU B)
 
 **3.** S = A OU (NON (B ET C))
+
+## Exercices bonus – Pour aller plus loin
+
+Ces peuvent être réalisés à l'aide du simulateur CircuitVerse.
+
+### Exercice 4 – Un système d'alarme
+
+Une maison possède trois détecteurs : A, B et C. Chacun vaut 1 lorsqu'il détecte une intrusion et 0 sinon.
+
+L'alarme doit se déclencher dans les situations suivantes :
+
+- Le détecteur A et le détecteur B détectent simultanément une intrusion.
+
+- Le détecteur C détecte une intrusion, à condition que le détecteur A ne détecte rien.
+
+**1.** Écrire une expression booléenne correspondant au fonctionnement de l'alarme.
+
+**2.** Construire la table de vérité de cette expression.
+
+**3.** Réaliser le circuit correspondant dans le simulateur et vérifier son fonctionnement.
+
+**4.** Une modification est apportée : l'alarme doit désormais se déclencher uniquement si exactement deux détecteurs sur trois détectent une intrusion. Modifier le circuit pour répondre à cette nouvelle consigne.
+
+### Exercice 5 – Concevoir un système de contrôle d'accès
+
+Un local possède trois conditions d'accès :
+
+- A : l'utilisateur possède un badge valide.
+
+- B : l'utilisateur connaît le code d'accès.
+
+- C : un responsable autorise l'accès.
+
+La porte doit s'ouvrir dans les situations suivantes :
+
+- L'utilisateur possède un badge valide et connaît le code d'accès.
+
+- Ou bien un responsable autorise l'accès, mais uniquement si le badge n'est pas invalide (on considère ici que NON A signifie que le badge n'est pas valide).
+
+**1.** Écrire une expression booléenne correspondant à cette règle.
+
+**2.** Construire la table de vérité.
+
+**3.** Réaliser le circuit dans le simulateur et vérifier son fonctionnement.
+
+**4.** On souhaite modifier le système : si le responsable autorise l'accès, la porte doit toujours s'ouvrir, quelles que soient les autres conditions. Modifier l'expression et le circuit.
