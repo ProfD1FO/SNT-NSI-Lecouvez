@@ -223,9 +223,9 @@ Dans ce cas, la méthode ne permet pas d'obtenir une représentation binaire fin
 
 **Que faire alors ?**
 
-On décide à l'avance du nombre de bits que l'on souhaite obtenir pour la partie décimale.
+On décide à l'avance du nombre de bits que l'on souhaite obtenir pour la partie décimale (après la virgule).
 
-Par exemple, si on décide de conserver uniquement 8 bits, on arrête les multiplications après avoir obtenu ces 8 chiffres, même si la partie décimale n'est pas égale à 0.
+Par exemple, si on décide de conserver uniquement 8 bits après la virgule, on arrête les multiplications après avoir obtenu ces 8 chiffres, même si la partie décimale n'est pas égale à 0. en revanche si elle est égale à 0 après par exemple 5 multiplications, on complète avec trois 0 à la fin (tout à droite).
 
 On obtient alors une représentation approchée du nombre initial. C'est ce qui explique les erreurs dans les calculs liés aux flottants : 0,1 + 0,2 est différent de 0,3 en Python car on ne peut pas représenter précisément ces deux valeurs en machine. On s'en rapproche donc le plus possible mais on reste forcément imprécis.
 
