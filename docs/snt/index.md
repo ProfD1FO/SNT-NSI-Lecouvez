@@ -41,3 +41,5 @@ Si vous ne souhaitez pas vous balader dans les différents thèmes, voici les li
 - [Fiche 8 - Réseaux sociaux](2-reseaux_sociaux/fichiers/fiche8_cyberharcelement.pdf)
 
 - [Fiche 9 - Réseaux sociaux](2-reseaux_sociaux/fichiers/fiche9_graphes.pdf)
+
+- [Fiche 10 - Programmation Python](annexe-python/fichiers/fiche10_python1.pdf)
