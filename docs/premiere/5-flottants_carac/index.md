@@ -20,7 +20,11 @@ Ce chapitre fait directment suite au chapitre 2 sur la représentation des entie
 
 - [Cours 1 — Les flottants](01-flottants.md)
 
+- [Cours 2 — Les caractères](03-caracteres.md)
+
 ### Exercices
 
 - [Exercices 1 — Les flottants](02-exos_flottants.md)
+
+- [Exercices 2 — Les caractères](04-exos_caracteres.md)
 

@@ -43,3 +43,5 @@ Si vous ne souhaitez pas vous balader dans les différents thèmes, voici les li
 - [Fiche 9 - Réseaux sociaux](2-reseaux_sociaux/fichiers/fiche9_graphes.pdf)
 
 - [Fiche 10 - Programmation Python](annexe-python/fichiers/fiche10_python1.pdf)
+
+- [Fiche 11 - Programmation Python](annexe-python/fichiers/fiche11_python2.pdf)
