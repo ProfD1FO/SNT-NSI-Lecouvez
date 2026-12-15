@@ -42,6 +42,8 @@ $$
 A = 65_{10} = 01000001_2
 $$
 
+Attention, même si seulement 7 bits sont utilisés en ASCII, on écrit tout de même les caractères sur 8 bits par souci de compatibilité. En ASCII, on aura donc toujours le premier bit à 0.
+
 **Mais cet encodage possède une limite importante :** il ne permet pas de représenter les caractères accentués français comme `é`, `è` ou `à`, ni les caractères de nombreuses autres langues.
 
 Il a donc fallu trouver une solution pour représenter davantage de caractères.
@@ -50,7 +52,9 @@ Il a donc fallu trouver une solution pour représenter davantage de caractères.
 
 Pour répondre à ce problème, plusieurs encodages ont été développés. L'un d'entre eux est **ISO-8859-1**, également appelé *Norme Latin-1*.
 
-Cet encodage reprend les 128 premières valeurs d'ASCII et ajoute de nouvelles possibilités.
+![](images/iso.png)
+
+Cet encodage reprend les mêmes 128 premières valeurs d'ASCII et ajoute de nouvelles possibilités.
 
 Ses principales caractéristiques sont :
 
@@ -116,9 +120,11 @@ Quelques exemples :
 | é | U+00E9 | C3 A9 |
 | € | U+20AC | E2 82 AC |
 
-On constate donc que tous les caractères ne prennent pas nécessairement la même place en mémoire.
+On constate donc que tous les caractères ne prennent pas nécessairement la même place en mémoire. 
 
-**À retenir :** Unicode définit les caractères et leur attribue des numéros. UTF-8 est une méthode permettant de représenter ces numéros sous forme d'octets.
+Nous ne verrons pas cette norme plus en détail ici car il peut-être assez long de comprendre le mécanisme de variation de la taille de la représentation.
+
+**À retenir :** Unicode définit les caractères et leur attribue des numéros. UTF-8 est une méthode permettant de représenter ces numéros sous forme d'octets. Ce nombre d'octets est variable (entre 1 et 4) et dépend des caractères.
 
 ## Les problèmes d'encodage
 
