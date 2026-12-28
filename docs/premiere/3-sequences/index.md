@@ -40,3 +40,7 @@ Dans ce chapitre, nous allons généraliser cette notion et découvrir d'autres 
 - [TP 1 — Codes détecteurs d'erreur](03-tp_codes.md)
 
 - [TP 2 — Jeu de cartes](06-tp_listes.md)
+
+### Révisions
+
+- [Révisions Python](09-dm_revisions.md)
