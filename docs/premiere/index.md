@@ -31,3 +31,5 @@ Attention, les cours présents sur ce site ne sont qu'un résumé et ne remplace
 - [Chapitre 4 - Architecture d'un ordinateur](4-architecture_materielle/index.md)
 
 - [Chapitre 5 - Représentation des flottants et caractères](5-flottants_carac/index.md)
+
+- [Chapitre 6 - Les dictionnaires](6-dictionnaires/index.md)
