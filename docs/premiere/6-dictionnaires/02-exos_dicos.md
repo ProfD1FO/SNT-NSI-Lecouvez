@@ -35,13 +35,19 @@ points = {
 Un commerçant souhaite gérer son stock de fruits. Pour cela, il utilise un dictionnaire dans lequel les clés sont les noms des fruits et les valeurs les quantités disponibles en kilogrammes.
 
 **1.** Créer un dictionnaire nommé `inventaire` contenant les informations suivantes :
+
 - 5 kg de pommes ;
+
 - 3 kg de poires ;
+
 - 8 kg de bananes.
 
 **2.** Le commerçant reçoit de nouveaux produits. Ajouter au dictionnaire :
+
 - 10 kg de tomates ;
+
 - 2,5 kg de cerises ;
+
 - 16 kg d'oranges.
 
 **3.** Afficher la quantité de poires disponibles.
@@ -76,8 +82,11 @@ verbes = {
 ```
 
 **1.** Compléter le dictionnaire `verbes` en ajoutant les verbes suivants :
+
 - aller : go, went, gone ;
+
 - faire : do, did, done ;
+
 - voir : see, saw, seen.
 
 **2.** Quelle instruction permet d'obtenir le prétérit du verbe « aller » ?
