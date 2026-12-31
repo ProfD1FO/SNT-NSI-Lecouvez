@@ -14,17 +14,17 @@ points = {
 }
 ```
 
-**1 ** Ajouter le point `"D"` de coordonnées `(-2, 5)`.
+**1** Ajouter le point `"D"` de coordonnées `(-2, 5)`.
 
-**2 ** Afficher les coordonnées du point `"B"`.
+**2** Afficher les coordonnées du point `"B"`.
 
-**3 ** Afficher l'abscisse du point `"A"`.
+**3** Afficher l'abscisse du point `"A"`.
 
-**4 ** Afficher l'ordonnée du point `"D"`.
+**4** Afficher l'ordonnée du point `"D"`.
 
-**5 ** Modifier les coordonnées du point `"C"` pour lui attribuer les coordonnées `(4, 3)`.
+**5** Modifier les coordonnées du point `"C"` pour lui attribuer les coordonnées `(4, 3)`.
 
-**6 ** Calculer la distance entre les points A et B. On rappelle que :
+**6** Calculer la distance entre les points A et B. On rappelle que :
 
 \(AB = \sqrt{(x_B-x_A)^2+(y_B-y_A)^2}\)
 
@@ -34,27 +34,27 @@ On pourra utiliser l'opérateur `**0.5` pour calculer une racine carrée.
 
 On souhaite gérer les quantités de fruits disponibles dans un magasin à l'aide d'un dictionnaire.
 
-**1 ** Créer un dictionnaire `inventaire` contenant les fruits suivants :
+**1** Créer un dictionnaire `inventaire` contenant les fruits suivants :
 
 - 5 kg de pommes ;
 - 3 kg de poires ;
 - 8 kg de bananes.
 
-**2 ** Ajouter les fruits suivants à l'inventaire :
+**2** Ajouter les fruits suivants à l'inventaire :
 
 - 10 kg de tomates ;
 - 2,5 kg de cerises ;
 - 16 kg d'oranges.
 
-**3 ** Afficher la quantité de poires disponibles.
+**3** Afficher la quantité de poires disponibles.
 
-**4 ** Ajouter 4 kg de pommes à la quantité déjà présente dans l'inventaire.
+**4** Ajouter 4 kg de pommes à la quantité déjà présente dans l'inventaire.
 
-**5 ** Vérifier si des kiwis sont présents dans l'inventaire.
+**5** Vérifier si des kiwis sont présents dans l'inventaire.
 
-**6 ** Supprimer les bananes de l'inventaire.
+**6** Supprimer les bananes de l'inventaire.
 
-**7 ** Parcourir le dictionnaire pour afficher le nom de chaque fruit et sa quantité, sous la forme :
+**7** Parcourir le dictionnaire pour afficher le nom de chaque fruit et sa quantité, sous la forme :
 
 ```text
 pommes : 9 kg
@@ -75,19 +75,19 @@ verbes = {
 }
 ```
 
-**1 ** Ajouter les verbes suivants au dictionnaire :
+**1** Ajouter les verbes suivants au dictionnaire :
 
 - aller : `("go", "went", "gone")` ;
 - faire : `("do", "did", "done")` ;
 - voir : `("see", "saw", "seen")`.
 
-**2 ** Afficher le prétérit du verbe `"aller"`.
+**2** Afficher le prétérit du verbe `"aller"`.
 
-**3 ** Afficher le participe passé du verbe `"voir"`.
+**3** Afficher le participe passé du verbe `"voir"`.
 
-**4 ** Ajouter le verbe `"prendre"` et ses trois formes anglaises : `("take", "took", "taken")`.
+**4** Ajouter le verbe `"prendre"` et ses trois formes anglaises : `("take", "took", "taken")`.
 
-**5 ** Parcourir le dictionnaire pour afficher chaque verbe français suivi de ses trois formes anglaises.
+**5** Parcourir le dictionnaire pour afficher chaque verbe français suivi de ses trois formes anglaises.
 
 ### Exercice 4 – Résultats d'une compétition
 
@@ -104,13 +104,13 @@ scores = {
 }
 ```
 
-**1 ** Parcourir le dictionnaire pour afficher le nom de chaque participant et son score.
+**1** Parcourir le dictionnaire pour afficher le nom de chaque participant et son score.
 
-**2 ** Parcourir le dictionnaire pour afficher uniquement les scores.
+**2** Parcourir le dictionnaire pour afficher uniquement les scores.
 
-**3 ** Afficher le nom des participants ayant obtenu un score supérieur ou égal à 15.
+**3** Afficher le nom des participants ayant obtenu un score supérieur ou égal à 15.
 
-**4 ** Écrire une fonction `meilleur_score(scores)` qui prend un dictionnaire en paramètre et renvoie le meilleur score obtenu.
+**4** Écrire une fonction `meilleur_score(scores)` qui prend un dictionnaire en paramètre et renvoie le meilleur score obtenu.
 
 Exemple :
 
@@ -119,7 +119,7 @@ Exemple :
 18
 ```
 
-**5 ** Écrire une fonction `admis(scores)` qui renvoie la liste des participants ayant obtenu un score supérieur ou égal à 10.
+**5** Écrire une fonction `admis(scores)` qui renvoie la liste des participants ayant obtenu un score supérieur ou égal à 10.
 
 Exemple :
 
@@ -128,7 +128,7 @@ Exemple :
 ['Alice', 'Baptiste', 'Camille', 'Emma']
 ```
 
-**6 ** Écrire une fonction `moyenne(scores)` qui renvoie la moyenne des scores.
+**6** Écrire une fonction `moyenne(scores)` qui renvoie la moyenne des scores.
 
 Exemple :
 
@@ -157,9 +157,9 @@ table = {
 message = "BONJOUR SALUT"
 ```
 
-**1 ** Compléter un programme permettant de chiffrer le message en remplaçant chaque lettre par sa correspondance dans le dictionnaire `table`. Les espaces doivent être conservés.
+**1** Compléter un programme permettant de chiffrer le message en remplaçant chaque lettre par sa correspondance dans le dictionnaire `table`. Les espaces doivent être conservés.
 
-**2 ** Écrire une fonction `chiffrage(texte, table)` qui prend un texte et un dictionnaire de correspondance en paramètres et renvoie le texte chiffré.
+**2** Écrire une fonction `chiffrage(texte, table)` qui prend un texte et un dictionnaire de correspondance en paramètres et renvoie le texte chiffré.
 
 Exemple :
 
@@ -168,7 +168,7 @@ Exemple :
 'BFSZFCU VWNCM'
 ```
 
-**3 ** Écrire une fonction `inverser(dico)` qui prend un dictionnaire en paramètre et renvoie un nouveau dictionnaire dans lequel les clés et les valeurs sont échangées.
+**3** Écrire une fonction `inverser(dico)` qui prend un dictionnaire en paramètre et renvoie un nouveau dictionnaire dans lequel les clés et les valeurs sont échangées.
 
 Exemple :
 
@@ -177,9 +177,9 @@ Exemple :
 {'W': 'A', 'B': 'B', 'H': 'C'}
 ```
 
-**4 ** Utiliser cette fonction pour créer le dictionnaire permettant de déchiffrer un message.
+**4** Utiliser cette fonction pour créer le dictionnaire permettant de déchiffrer un message.
 
-**5 ** Déchiffrer le message suivant à l'aide du dictionnaire obtenu :
+**5** Déchiffrer le message suivant à l'aide du dictionnaire obtenu :
 
 ```python
 message_code = "HYHQ YVM CS HDQPPUY AY VCBVMQMCMQFS"
@@ -201,7 +201,7 @@ visites = {
 }
 ```
 
-**1 ** Écrire une fonction `nombre_visites(dico)` qui renvoie le nombre total de visites effectuées par tous les utilisateurs.
+**1** Écrire une fonction `nombre_visites(dico)` qui renvoie le nombre total de visites effectuées par tous les utilisateurs.
 
 Exemple :
 
@@ -210,7 +210,7 @@ Exemple :
 77
 ```
 
-**2 ** Écrire une fonction `utilisateurs_actifs(dico)` qui renvoie la liste des utilisateurs ayant effectué au moins 10 visites.
+**2** Écrire une fonction `utilisateurs_actifs(dico)` qui renvoie la liste des utilisateurs ayant effectué au moins 10 visites.
 
 Exemple :
 
@@ -219,7 +219,7 @@ Exemple :
 ['Alice', 'Camille', 'Emma', 'Gabriel']
 ```
 
-**3 ** Écrire une fonction `rechercher(dico, n)` qui renvoie la liste des utilisateurs ayant effectué exactement `n` visites.
+**3** Écrire une fonction `rechercher(dico, n)` qui renvoie la liste des utilisateurs ayant effectué exactement `n` visites.
 
 Exemples :
 
@@ -231,7 +231,7 @@ Exemples :
 []
 ```
 
-**4 ** Écrire une fonction `utilisateur_max(dico)` qui renvoie le nom de l'utilisateur ayant effectué le plus de visites.
+**4** Écrire une fonction `utilisateur_max(dico)` qui renvoie le nom de l'utilisateur ayant effectué le plus de visites.
 
 Exemple :
 
@@ -264,9 +264,9 @@ classes = {
 }
 ```
 
-**1 ** Afficher la capacité de la salle dans laquelle se trouve la classe `"1B"`.
+**1** Afficher la capacité de la salle dans laquelle se trouve la classe `"1B"`.
 
-**2 ** Écrire une fonction `capacites_classes(classes, salles)` qui renvoie un dictionnaire associant à chaque classe la capacité d'accueil de sa salle.
+**2** Écrire une fonction `capacites_classes(classes, salles)` qui renvoie un dictionnaire associant à chaque classe la capacité d'accueil de sa salle.
 
 Exemple :
 
@@ -275,7 +275,7 @@ Exemple :
 {'1A': 24, '1B': 20, '1C': 30, '1D': 28}
 ```
 
-**3 ** Écrire une fonction `classes_salle(classes, salle)` qui renvoie la liste des classes se trouvant dans la salle indiquée.
+**3** Écrire une fonction `classes_salle(classes, salle)` qui renvoie la liste des classes se trouvant dans la salle indiquée.
 
 Exemple :
 
@@ -284,7 +284,7 @@ Exemple :
 ['1A']
 ```
 
-**4 ** Écrire une fonction `salle_max(salles)` qui renvoie le nom de la salle ayant la plus grande capacité d'accueil.
+**4** Écrire une fonction `salle_max(salles)` qui renvoie le nom de la salle ayant la plus grande capacité d'accueil.
 
 Exemple :
 
@@ -293,7 +293,7 @@ Exemple :
 'B101'
 ```
 
-**5 ** Écrire une fonction `repartition(classes)` qui renvoie un dictionnaire associant à chaque salle la liste des classes qui s'y trouvent.
+**5** Écrire une fonction `repartition(classes)` qui renvoie un dictionnaire associant à chaque salle la liste des classes qui s'y trouvent.
 
 Exemple :
 
