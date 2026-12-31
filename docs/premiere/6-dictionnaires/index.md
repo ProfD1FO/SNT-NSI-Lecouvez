@@ -1,4 +1,4 @@
-# Les dictionnaires Python
+# Chapitre 6 - Les dictionnaires Python
 
 Pour la dernière fois de cette année, vous allez découvrir une nouvelle structure de données en Python. 
 

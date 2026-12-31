@@ -15,10 +15,15 @@ points = {
 ```
 
 1. Ajouter le point D de coordonnées (-2, 5) au dictionnaire.
+
 2. Quelle instruction permet d'afficher les coordonnées du point B ?
+
 3. Quelle instruction permet d'afficher l'abscisse du point A ?
+
 4. Quelle instruction permet d'afficher l'ordonnée du point D ?
+
 5. Écrire une instruction permettant de modifier les coordonnées du point C pour lui donner les coordonnées (4, 3).
+
 6. On souhaite calculer la distance entre les points A et B. Pour cela, on utilise la formule :
 
    \[
@@ -35,16 +40,19 @@ Un commerçant souhaite gérer son stock de fruits. Pour cela, il utilise un dic
    - 5 kg de pommes ;
    - 3 kg de poires ;
    - 8 kg de bananes.
-
 2. Le commerçant reçoit de nouveaux produits. Ajouter au dictionnaire :
    - 10 kg de tomates ;
    - 2,5 kg de cerises ;
    - 16 kg d'oranges.
 
 3. Afficher la quantité de poires disponibles.
+
 4. Le commerçant reçoit une nouvelle livraison de 4 kg de pommes. Modifier le dictionnaire pour prendre en compte cette livraison, sans remplacer la quantité déjà présente mais en l'ajoutant directement à celle-ci.
+
 5. Le commerçant souhaite vérifier s'il possède des kiwis en stock. Écrire une instruction permettant de tester si la clé `"kiwis"` est présente dans le dictionnaire.
+
 6. Le commerçant ne vend plus de bananes. Supprimer cette entrée du dictionnaire.
+
 7. Écrire une boucle permettant d'afficher chaque fruit et la quantité correspondante sous la forme :
 
    ```text
@@ -74,8 +82,11 @@ verbes = {
    - voir : see, saw, seen.
 
 2. Quelle instruction permet d'obtenir le prétérit du verbe « aller » ?
+
 3. Quelle instruction permet d'obtenir le participe passé du verbe « voir » ?
-4. Ajouter le verbe « prendre » avec ses trois formes que vous connaissez certainement
+
+4. Ajouter le verbe « prendre » avec ses trois formes que vous connaissez certainement.
+
 5. Écrire une boucle permettant d'afficher chaque verbe français accompagné de ses trois formes anglaises.
 
    On souhaite obtenir un affichage de ce type :
@@ -102,8 +113,11 @@ scores = {
 ```
 
 1. Écrire une boucle permettant d'afficher le nom de chaque participant et son score.
+
 2. Écrire une boucle permettant d'afficher uniquement les scores des participants.
+
 3. Écrire une boucle permettant d'afficher le nom des participants ayant obtenu **au moins 15 points**.
+
 4. Écrire une fonction `meilleur_score(scores)` qui prend un dictionnaire en paramètre et renvoie le score le plus élevé.
 
    Exemple d'exécution :
@@ -159,7 +173,7 @@ On considère également le message suivant :
 message = "BONJOUR SALUT"
 ```
 
-**Partie A – Chiffrer un message**
+### Partie A – Chiffrer un message
 
 1. Compléter le programme suivant en remplaçant les pointillés pour obtenir le message chiffré.
 
@@ -173,7 +187,7 @@ message = "BONJOUR SALUT"
    print(...)
    ```
 
-2. Écrire une fonction `chiffrage(texte, table)` qui prend en paramètres un texte écrit en majuscules et une table de chiffrement, puis renvoie le texte chiffré. On pourra à réutiliser le code de la question précédente et à l'adapter légèrement.
+2. Écrire une fonction `chiffrage(texte, table)` qui prend en paramètres un texte écrit en majuscules et une table de chiffrement, puis renvoie le texte chiffré. On pourra réutiliser le code de la question précédente et l'adapter légèrement.
 
    Exemple d'exécution :
 
@@ -184,11 +198,11 @@ message = "BONJOUR SALUT"
 
 3. Tester cette fonction avec un autre message de votre choix.
 
-**Partie B – Déchiffrer un message**
+### Partie B – Déchiffrer un message
 
 Pour déchiffrer un message, il faut construire une nouvelle table dans laquelle les clés et les valeurs sont inversées.
 
-4. Écrire une fonction `inverser(dico)` qui prend en paramètre un dictionnaire et renvoie un nouveau dictionnaire dans lequel les anciennes valeurs deviennent les clés et les anciennes clés deviennent les valeurs.
+1. Écrire une fonction `inverser(dico)` qui prend en paramètre un dictionnaire et renvoie un nouveau dictionnaire dans lequel les anciennes valeurs deviennent les clés et les anciennes clés deviennent les valeurs.
 
    Exemple d'exécution :
 
@@ -197,9 +211,9 @@ Pour déchiffrer un message, il faut construire une nouvelle table dans laquelle
    {'W': 'A', 'B': 'B', 'H': 'C'}
    ```
 
-5. Tester cette fonction avec la table de chiffrement. Vérifier que la nouvelle table permet bien de retrouver les lettres d'origine.
+2. Tester cette fonction avec la table de chiffrement. Vérifier que la nouvelle table permet bien de retrouver les lettres d'origine.
 
-6. En utilisant les deux fonctions précédentes, déchiffrer le message suivant :
+3. En utilisant les deux fonctions précédentes, déchiffrer le message suivant :
 
    ```python
    message_code = "HYHQ YVM CS HDQPPUY AY VCBVMQMCMQFS"
@@ -329,4 +343,3 @@ Le premier associe à chaque salle sa capacité d'accueil. Le second associe à 
    >>> repartition(classes)
    {'B102': ['1A'], 'B104': ['1B'], 'B101': ['1C'], 'B103': ['1D']}
    ```
-
